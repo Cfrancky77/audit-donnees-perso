@@ -3,7 +3,7 @@
 maigret==0.6.6
 holehe==1.61
 # Essai (option « user-scanner » dans l'interface) : version figée, licence MIT.
-user-scanner==1.5.2.5
+user-scanner==1.5.2.7
 sherlock-project==0.16.2
 # Serveur web : versions résolues par le build CI du 2026-11-06 (test de fumée vert).
 fastapi==0.162.2
