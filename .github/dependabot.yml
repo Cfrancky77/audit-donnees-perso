@@ -4,7 +4,14 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]
   - package-ecosystem: pip
     directory: /appimage
     schedule:
       interval: weekly
+    # Une seule PR par semaine : chaque fusion sur main publie une release.
+    groups:
+      dependances:
+        patterns: ["*"]
